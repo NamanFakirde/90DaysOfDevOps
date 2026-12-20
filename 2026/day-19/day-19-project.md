@@ -3,20 +3,20 @@
 ## Challenge Tasks
 
 ### Task 1: Log Rotation Script
-Create `log_rotate.sh` that:
+Created `log_rotate.sh` that:
 1. Takes a log directory as an argument (e.g., `/var/log/myapp`)
 2. Compresses `.log` files older than 7 days using `gzip`
 3. Deletes `.gz` files older than 30 days
 4. Prints how many files were compressed and deleted
 5. Exits with an error if the directory doesn't exist
 
-[log rotation script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/log_rotate.sh)
 ![log_rotation_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/log-rotate-image.png)
+[log rotation script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/log_rotate.sh)
 
 ---
 
 ### Task 2: Server Backup Script
-Create `backup.sh` that:
+Created `backup.sh` that:
 1. Takes a source directory and backup destination as arguments
 2. Creates a timestamped `.tar.gz` archive (e.g., `backup-2026-02-08.tar.gz`)
 3. Verifies the archive was created successfully
@@ -24,14 +24,14 @@ Create `backup.sh` that:
 5. Deletes backups older than 14 days from the destination
 6. Handles errors — exit if source doesn't exist
 
-[backup script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/backup.sh)
 ![backup_script_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/backup-image.png)
+[backup script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/backup.sh)
 
 ---
 
 ### Task 3: Crontab
 1. Read: `crontab -l` — what's currently scheduled?
-2. Understand cron syntax:
+2. Understood cron syntax:
    ```
    * * * * *  command
    │ │ │ │ │
@@ -55,8 +55,8 @@ Create `maintenance.sh` that:
 3. Logs all output to `/var/log/maintenance.log` with timestamps
 4. Write the cron entry to run it daily at 1 AM
 
-[maintenance script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/maintenance.sh)
 ![maintenance_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/maintenance-image.png)
+[maintenance script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/maintenance.sh)
 
 
 ## What I learned
