@@ -10,8 +10,9 @@ Created `log_rotate.sh` that:
 4. Prints how many files were compressed and deleted
 5. Exits with an error if the directory doesn't exist
 
-![log_rotation_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/log-rotate-image.png)
 [log rotation script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/log_rotate.sh)
+
+![log_rotation_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/log-rotate-image.png)
 
 ---
 
@@ -24,8 +25,9 @@ Created `backup.sh` that:
 5. Deletes backups older than 14 days from the destination
 6. Handles errors — exit if source doesn't exist
 
-![backup_script_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/backup-image.png)
 [backup script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/backup.sh)
+
+![backup_script_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/backup-image.png)
 
 ---
 
@@ -55,8 +57,9 @@ Create `maintenance.sh` that:
 3. Logs all output to `/var/log/maintenance.log` with timestamps
 4. Write the cron entry to run it daily at 1 AM
 
-![maintenance_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/maintenance-image.png)
 [maintenance script](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Scripts/maintenance.sh)
+
+![maintenance_image](https://github.com/NamanFakirde/90DaysOfDevOps/blob/main/2026/day-19/Images/maintenance-image.png)
 
 
 ## What I learned
