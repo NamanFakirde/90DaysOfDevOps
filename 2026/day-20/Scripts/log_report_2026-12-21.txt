@@ -1,0 +1,22 @@
+Date of analysis: Mon Dec 21 21:39:33 UTC 2026
+Log file name: app.log
+Total line processed: 60
+Total error count: 10
+--- Top 5 Error Messages ---
+      2    [PaymentGateway] Upstream timeout from Razorpay endpoint (504 Gateway Timeout)
+      1    [WebhookDispatcher] Delivery failed for endpoint https://partner.io/hook (HTTP 429)
+      1    [OrderService] Order #ORD-44102 aborted due to payment circuit breaker
+      1    [LogRotator] Failed to compress /var/log/app.log.1: No space left on device
+      1    [EmailWorker] Failed to send receipt to user_id=8841: SMTP connection refused
+
+--- Critical Events ---
+19:2026-12-22 01:24:01,890 CRITICAL [PaymentGateway] Circuit breaker OPEN: Payment provider unreachable after 3 consecutive failures
+24:2026-12-22 01:28:12,998 CRITICAL [Database] Primary database connection lost: FATAL: remaining connection slots are reserved
+27:2026-12-22 01:28:15,002 CRITICAL [ClusterManager] Failover failed: Secondary replica db-replica-02 lagging by 480 seconds
+31:2026-12-22 01:32:19,004 CRITICAL [Kernel] Out of memory: Killed process 4812 (java) total-vm:12481920kB, anon-rss:7912400kB
+32:2026-12-22 01:32:20,115 CRITICAL [Watchdog] Main application process terminated unexpectedly (exit code 137)
+38:2026-12-22 01:35:12,847 CRITICAL [Security] Brute-force intrusion detected: 500+ failed root SSH login attempts from 185.220.101.42
+43:2026-12-22 01:39:02,448 CRITICAL [Storage] Disk partition /var/log is 100% full; audit logging suspended
+52:2026-12-22 01:47:18,490 CRITICAL [HardwareMonitor] CPU package 0 temperature exceeded critical threshold (98°C)
+59:2026-12-22 01:52:00,001 CRITICAL [DependencyCheck] Upstream core authentication microservice health check returned DOWN
+
